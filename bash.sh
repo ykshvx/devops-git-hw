@@ -1,6 +1,7 @@
 #!/bin/bash
 LIMIT=${1:-10}
 COUNTER=0
+echo "Starting counter..."
 while [ $COUNTER -lt $LIMIT ]
 do
    echo "The counter is $COUNTER"
